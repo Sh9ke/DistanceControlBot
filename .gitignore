@@ -1,0 +1,19 @@
+# PyCharm
+.idea/
+*.iml
+
+# Local Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local settings
+.env
+.env.*
+!.env.example
+
+# Local photos and screenshots
+cam.png
+Sreenshot.jpg
+Screenshot.jpg
